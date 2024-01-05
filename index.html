@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John An | Software Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <nav id="desktop-nav">
+        <div class="logo">John An</div>
+        <div>
+            <div class="nav-links-container">
+                <div class="nav-links">
+                    <li><a class="nav-item" href="#about">About</a></li>
+                    <li><a class="nav-item" href="#skills">Skills</a></li>
+                    <li><a class="nav-item" href="#projects">Projects</a></li>
+                    <li><a class="nav-item" href="#experiences">Experience</a></li>
+                    <li><a class="nav-item" href="#contact">Contact</a></li>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">John An</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="#about" onclick="toggleMenu()">About</a></li>
+                <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+                <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+                <li><a href="#experiences" onclick="toggleMenu()">Experience</a></li>
+                <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+            </div>
+        </div>
+        <script>
+            function toggleMenu() {
+                const menu = document.querySelector(".menu-links");
+                const icon = document.querySelector(".hamburger-icon");
+                menu.classList.toggle("open");
+                icon.classList.toggle("open");
+            }
+        </script>
+    </nav>
+    <main>
+        <section id="profile">
+            <div class="text">
+                <p class="title-p1"> - HELLO</p>
+                <h1 class="title">I'm <span class="name-text">John (Jung Hoon)</span></h1>
+                <p class="text-p2">
+                    Software Engineer, Web Developer, Backend Engineer <br/>
+                    located in southern California. Currently actively seeking opportunities. 
+                </p>
+                <div class="btn-container">
+                    <button 
+                        class="resume-btn"
+                        onclick="location.href='https://docs.google.com/document/d/1mURIWY5jVP0SoNlQhBIRNT5Ockf62uRqUpfO1Vt-RQU/edit'"
+                    >
+                        Download CV
+                    </button>
+                    <button 
+                        class="contact-btn"
+                        onclick="location.href='#contact'"
+                    >
+                        Contact
+                    </button>
+                </div>
+                <div id="socials-container">
+                    <img
+                        src="./assets/gmail.png"
+                        alt="Gmail"
+                        class="icon"
+                        onclick="location.href='mailto:junghooonan@gmail.com'"
+                    >
+                    <img 
+                        src="./assets/linkedin.png"
+                        alt="LinkedIn Profile"
+                        class="icon"
+                        onclick="location.href='https://www.linkedin.com/in/junghoona/'"
+                    >
+                    <img
+                        src="./assets/github.png"
+                        alt="GitHub Profile"
+                        class="icon"
+                        onclick="location.href='https://github.com/junghoona'"
+                    >
+                </div>
+            </div>
+            <div class="pic-container">
+                <img
+                    src="./assets/profile-pic.png"
+                    alt="Profile Picture"
+                    class="profile-pic"
+                >
+            </div>
+        </section>
+        <section id="about">
+            <p class="text-p1">Get To Know More</p>
+            <h1 class="title">About Me</h1>
+            <div class="section-container">
+                <div class="pic-container">
+                    <img 
+                        src="./assets/profile-pic.png"
+                        alt="John An Profile Picture"
+                        class=""
+                    >
+                </div>
+                <div class="about-detail-container">
+                    <div class="text-container">
+                        <p>
+                            I'm a software engineer based in the socal Orange County area.
+                            I have always gravitated towards the use of technology for good to tackle new challenges, innovate for the future, and improve peoples' lives.
+                            Visualizing a future in tech, I started to learn programming in Python after completing my undergraduate studies in Economics. <br /><br />
+
+                            Throughout my internship as a test automation engineer and full-time bootcamp, I came to understand the importance of attention to detail, adaptability, and working well both independently and in a team dynamic to drive solutions.
+                            
+                            Combining past experiences with my endeavor to create meaningful impact in this field, I am determined to continually sharpen my skills, stay updated on new technologies to facilitate growth, and bring fresh, unique perspectives to contribute to a winning environment.<br /><br />
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <img
+                src="./assets/arrow-icon.png"
+                alt="Arrow Down Icon"
+                class="arrow-icon"
+                onclick="location.href='./index.html#skills'"
+            />
+        </section>
+
+        <section id="skills">
+            <p class="text-p1">Explore My</p>
+            <h1 class="title">Technical Skills</h1>
+            <div class="skills-detail-container">
+                <div class="about-container">
+                    <div class="detail-container">
+                        <h2 class="skill-title">Frontend Development</h2>
+                        <div class="article-container">
+                            <article>
+                                <img 
+                                    src="./assets/html5.png"
+                                    alt="Skill Icon"
+                                    class="icon"
+                                />
+                            </article>
+                            <article>
+                                <img 
+                                    src="./assets/css3.png"
+                                    alt="Skill Icon"
+                                    class="icon"
+                                />
+                            </article>
+                            <article>
+                                <img 
+                                    src="./assets/javascript.png"
+                                    alt="Skill Icon"
+                                    class="icon"
+                                />
+                            </article>
+                            <article>
+                                <img 
+                                    src="./assets/react.png"
+                                    alt="Skill Icon"
+                                    class="icon"
+                                />
+                            </article>
+                            <article>
+                                <img 
+                                    src="./assets/bootstrap.png"
+                                    alt="Skill Icon"
+                                    class="icon"
+                                />
+                            </article>
+                            <article>
+                                <img 
+                                    src="./assets/chakraui.png"
+                                    alt="Skill Icon"
+                                    class="chakra-icon"
+                                />
+                            </article>
+                        </div>
+                    </div>
+                    <div class="detail-container">
+                        <h2 class="skill-title">Backend Development</h2>
+                        <div class="article-container">
+                            <article>
+                                <img 
+                                    src="./assets/python.png"
+                                    alt="Skill Icon"
+                                    class="icon"
+                                />
+                            </article>
+                            <article>
+                                <img 
+                                    src="./assets/postgres.png"
+                                    alt="Skill Icon"
+                                    class="icon"
+                                />
+                            </article>
+                            <article>
+                                <img 
+                                    src="./assets/django.png"
+                                    alt="Skill Icon"
+                                    class="icon"
+                                />
+                            </article>
+                            <article>
+                                <img 
+                                    src="./assets/git.png"
+                                    alt="Skill Icon"
+                                    class="icon"
+                                />
+                            </article>
+                            <article>
+                                <img 
+                                    src="./assets/docker.png"
+                                    alt="Skill Icon"
+                                    class="icon"
+                                />
+                            </article>
+                            <article>
+                                <img 
+                                    src="./assets/aws.png"
+                                    alt="Skill Icon"
+                                    class="icon"
+                                />
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <img
+                src="./assets/arrow-icon.png"
+                alt="Arrow Down Icon"
+                class="arrow-icon"
+                onclick="location.href='./index.html#projects'"
+            />
+        </section>
+
+        <section id="projects">
+            <p class="text-p1">Browse My Recent</p>
+            <h1 class="title">Projects</h1>
+            <div class="skill-detail-container">
+                <div class="about-container">
+                    <div class="detail-container color-container">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/work-in-progress.png"
+                                alt="Project 1"
+                                class="wip-img"
+                            />
+                        </div>
+                        <h2 class="skill-title project-title">SmartBudget</h2>
+                        <h3 class="project-description">Web App for Tracking Spending & Budgeting Finances</h3>
+                        <p class="project-tools">React.js, JavaScript, Python, JWT, PostgreSQL, Docker</p>
+                        <div class="btn-container">
+                            <button 
+                                class="btn contact-btn"
+                                onclick="location.href='https://github.com/junghoona/Smartbudget'"
+                            >
+                                GitHub
+                            </button>
+                            <button disabled
+                                class="btn-disabled resume-btn project-btn"
+                                onclick="location.href='https://github.com/junghoona/Smartbudget'"
+                            >
+                                Public URL
+                            </button>
+                        </div>
+                    </div>
+                    <div class="detail-container color-container">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/project-2.png"
+                                alt="Project 2"
+                                class="project-img"
+                            />
+                        </div>
+                        <h2 class="skill-title project-title">Grassroots</h2>
+                        <h3 class="project-description">Web App for Community Connection Platform</h3>
+                        <p class="project-description">React.js, JavaScript, Python, FastAPI, JWT, PostgreSQL, CI/CD, Docker</p>
+                        <div class="btn-container">
+                            <button 
+                                class="btn contact-btn"
+                                onclick="location.href='https://github.com/junghoona/grassroots'"
+                            >
+                                GitHub
+                            </button>
+                            <button 
+                                class="btn resume-btn project-btn"
+                                onclick="location.href='https://good-coders.gitlab.io/module3-project-gamma/'"
+                            >
+                                Public URL
+                            </button>
+                        </div>
+                    </div>
+                    <div class="detail-container color-container">
+                        <div class="article-container">
+                            <img 
+                                src="./assets/project-3.png"
+                                alt="Project 3"
+                                class="project-img"
+                            />
+                        </div>
+                        <h2 class="skill-title project-title">CarDeals</h2>
+                        <h3 class="project-description">Web App for Creating Car Sales and Service Appointments</h3>
+                        <p class="project-tools">React.js, JavaScript, Python, Django, PostgreSQL, CI/CD, Docker</p>
+                        <div class="btn-container">
+                            <button 
+                                class="btn contact-btn"
+                                onclick="location.href='https://github.com/junghoona'"
+                            >
+                                GitHub
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <img
+                src="./assets/arrow-icon.png"
+                alt="Arrow Down Icon"
+                class="arrow-icon"
+                onclick="location.href='./index.html#experiences'"
+            />
+        </section>
+
+        <section id="experiences">
+            <p class="text-p1">My Professional</p>
+            <h1 class="title">Experiences</h1>
+            <div class="timeline">
+                <div class="container left">
+                    <div class="content">
+                        <h2><bold>Irvine Valley College</bold><br/> Math Teaching Assistant</h2>
+                        <p>Jul. 2021 - Dec. 2021</p>
+                    </div>
+                </div>
+                <div class="container right">
+                    <div class="content">
+                        <h2><bold>Teradek LLC </bold><br /> Test Automation Engineer Intern</h2>
+                        <p>Jan. 2022 - Aug. 2022</p>
+                    </div>
+                </div>
+                <div class="container left">
+                    <div class="content">
+                        <h2><bold>SurePrep</bold><br /> Data Verification Specialist</h2>
+                        <p>Jan. 2023 - Apr. 2023</p>
+                    </div>
+                </div>
+                <div class="container right">
+                    <div class="content">
+                        <h2><bold>Personal Projects</bold></h2>
+                        <p>Present</p>
+                    </div>
+                </div>
+            </div>
+            <img
+                src="./assets/arrow-icon.png"
+                alt="Arrow Down Icon"
+                class="arrow-icon"
+                onclick="location.href='./index.html#contact'"
+            />
+        </section>
+
+        <section id="contact">
+            <h1 class="title">Contact Me</h1>
+            <div class="form-container ">
+                <form action="https://usebasin.com/f/eb457d2e527b" method="POST">
+                    <h3>Let's Connect!</h3>
+                    <input type="text" id="name" placeholder="Enter your name" name="Contact-Name" required>
+                    <input type="email" spellcheck="true" id="email" placeholder="Enter your email" name="Contact-Email" required>
+                    <textarea id="message" rows="4" placeholder="Message" name="Contact-Message">
+                    </textarea><br>
+                    <button class="form-btn" type="submit">
+                        Send
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <nav>
+            <div class="nav-links-container">
+                <div class="nav-links">
+                    <li><a class="nav-item" href="#about">About</a></li>
+                    <li><a class="nav-item" href="#skills">Skills</a></li>
+                    <li><a class="nav-item" href="#projects">Projects</a></li>
+                    <li><a class="nav-item" href="#experiences">Experience</a></li>
+                    <li><a class="nav-item" href="#contact">Contact</a></li>
+                </div>
+            </div>
+        </nav>
+    </footer>
+</body>
+</html>
